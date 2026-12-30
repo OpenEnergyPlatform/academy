@@ -32,6 +32,9 @@ authors:
   - name: Madeleine Breitkrutz
     alias: @madbkr
     affiliation: OvGU
+  - name: Junhao Chen
+    alias: "@yisuanwang"
+    affiliation: "SIGS, Tsinghua University"
 title: "Open Energy Academy"
 license: AGPL-3.0
 url: "https://github.com/OpenEnergyPlatform/academy"
