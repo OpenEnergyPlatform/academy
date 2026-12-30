@@ -41,6 +41,7 @@ Here is a template for new release sections
 
 ### Updated
 
+- Add troubleshooting guidance to OEP Client Python download tutorial (#252)
 - Update the title of course 5 [(#263)](https://github.com/OpenEnergyPlatform/academy/pull/263)
 - Licensing course: Update link to UrhG [(#201)](https://github.com/OpenEnergyPlatform/academy/pull/201)
 - Update the GitHub repo link [(#200)](https://github.com/OpenEnergyPlatform/academy/pull/200)
